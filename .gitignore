@@ -1,0 +1,12 @@
+# Claves y suscripciones: nunca se suben
+.tranque.env
+*.pem
+suscritos.json*
+
+# Datos, copias y temporales
+*.csv
+*.jsonl
+*.log
+*.bak*
+tranque_estado.json
+__pycache__/
