@@ -17,10 +17,10 @@ COLORES = {"verde": "#0aac23", "amarilla": "#fbb315", "roja": "#dc3c3d", "": "#b
 TEXTOS = {"verde": "🟢 Fluido", "amarilla": "🟡 Se está poniendo feo", "roja": "🔴 Tranque"}
 MAX_PUNTOS = 100  # la gráfica de arriba muestra solo las últimas 100 lecturas
 DIAS_SEMANA = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]  # weekday(): lunes = 0
-# Columnas de la matriz = el horario de cron (12:00 a 18:55, desde el 19/12; antes 12:00 a 19:55).
-# La columna "18" cubre de 18:00 a 18:55. Lecturas fuera de este horario (las de 19 hasta el 19/12,
-# las de 11:00 del 10 al 12/12 y las de 20 del 9/12) siguen en el CSV pero no salen aquí.
-HORAS = list(range(12, 19))
+# Columnas de la matriz = el horario de cron (13:00 a 18:56, desde el 28/12; antes 12:00 a 18:55).
+# La columna "18" cubre de 18:00 a 18:56. Lecturas fuera de este horario (las de 12 hasta el 27/12,
+# las de 19 hasta el 19/12, las de 11:00 del 10 al 12/12 y las de 20 del 9/12) siguen en el CSV pero no salen aquí.
+HORAS = list(range(13, 19))
 
 
 def leer():

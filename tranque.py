@@ -2,8 +2,8 @@
 # Alerta de tranque en la Vía Domingo Díaz, sentido Tocumen (el de la tarde).
 # Consulta Google Routes y manda un aviso cuando cambia el color:
 #   amarilla = se está poniendo feo, roja = tranque, verde = despejó.
-# El horario lo pone cron: cada 5 min de 12:00 a 19:55, todos los días = 96 consultas.
-# Google Demo Key: máximo 100 consultas al día (el 13/12 cortó en la 95: no subir de 96).
+# El horario lo pone cron: cada 4 min de 13:00 a 18:56, todos los días = 90 consultas.
+# Google Demo Key: máximo 100 consultas al día (el 13/12 cortó en la 95: no pasar de 95).
 
 import csv
 import datetime
